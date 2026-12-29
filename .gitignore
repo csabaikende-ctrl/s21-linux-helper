@@ -1,0 +1,7 @@
+/out/
+/keys/
+*.apk
+*.apk.idsig
+*.p12
+*.keystore
+*.jks
